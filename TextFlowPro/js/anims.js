@@ -38,6 +38,7 @@
     function OC(id, cat, name, unit, stag, dur, ch, order) { add(A.OUT, id, cat, name, unit, stag, dur, ch, order); }
 
     // ================================================================= IN
+    I('usifDrop',   'Essential', 'Usif Drop (Test)',  'c', 0.05, 0.8, { o: 0, y: -1.4, r: -30 }, 'outBounce', 0.3);
     I('fade',       'Essential', 'Fade',              'c', 0.03, 0.5, { o: 0 }, 'outCubic');
     I('fadeWords',  'Essential', 'Fade Words',        'w', 0.10, 0.5, { o: 0 }, 'outCubic');
     I('fadeLines',  'Essential', 'Fade Lines',        'l', 0.15, 0.6, { o: 0 }, 'outCubic');

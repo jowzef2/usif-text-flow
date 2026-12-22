@@ -1,7 +1,7 @@
 {
- "version": "2.1.1",
+ "version": "2.1.2",
  "notes": [
-  "تحديث تجريبي - ماكو أي تغيير بالأداة"
+  "أنيميشن جديد للفحص: Usif Drop (Test) بقسم In"
  ],
  "files": [
   {
@@ -18,7 +18,7 @@
   },
   {
    "path": "js/anims.js",
-   "sha256": "008701ce8ed811daae06a8feb6102d716a25a9f15bc04e83380e122d3f2e2129"
+   "sha256": "7c53bdd1d536a6680c0d1026113e02233f0aae295e37544c034830a495ce6cc0"
   },
   {
    "path": "js/app.js",
@@ -58,7 +58,7 @@
   },
   {
    "path": "version.json",
-   "sha256": "940b07b7a789af02862a6a864b0ecc7ab5412ffebe572e158cb8235a95957b6e"
+   "sha256": "646df08b584a5da06577965ed03a36356a1bf094a1a50c7d9cf0d69b1aa81d92"
   }
  ]
 }
