@@ -1,0 +1,64 @@
+{
+ "version": "2.1.0",
+ "notes": [
+  "أول إصدار بيه التحديث التلقائي"
+ ],
+ "files": [
+  {
+   "path": "CSXS/manifest.xml",
+   "sha256": "8588a0b9761a89a11b68997f113e54080f00c227f6cf5d6471504940836db9f0"
+  },
+  {
+   "path": "css/style.css",
+   "sha256": "56c6e0099080296e36e5602480708b505b6d1f7f5cfbe780d44a38fbcbdf5974"
+  },
+  {
+   "path": "index.html",
+   "sha256": "e2937daa6446c29f3ea79b046c8c74aaec3f5f6f85141b14a018904dfbbd9983"
+  },
+  {
+   "path": "js/anims.js",
+   "sha256": "008701ce8ed811daae06a8feb6102d716a25a9f15bc04e83380e122d3f2e2129"
+  },
+  {
+   "path": "js/app.js",
+   "sha256": "92bd42e2b9bcae16dcac68aae33467d0cee090022e0ec3b3874607f0ebe69853"
+  },
+  {
+   "path": "js/arabic.js",
+   "sha256": "ecb6ad84b9afddb230a7ac4706827ec1dee1a9e3ccc5a83ca30dd6db4d702b6d"
+  },
+  {
+   "path": "js/cep-lite.js",
+   "sha256": "fa707b25553b2c4601070f39d24a8d0e9fa6d6e7c322c42a620f609f95229f9e"
+  },
+  {
+   "path": "js/core.js",
+   "sha256": "3dd5637b9d0e906a47e4e1abdd00271727438871c3a01527242fa71a267389d4"
+  },
+  {
+   "path": "js/fonts.js",
+   "sha256": "8ea12eac1fe2737ebdb5801ee4541347dc00857d1a12bc12fe3464581748e33f"
+  },
+  {
+   "path": "js/looks.js",
+   "sha256": "731f5867f33b5be817a86a0c2a5fc5ebabb9a5841798728c61f1edcb1b587235"
+  },
+  {
+   "path": "js/stage.js",
+   "sha256": "8105a92ae59d57d5334607070b56a841fff6e1b4e753fc0d3669818b05a640c5"
+  },
+  {
+   "path": "js/updater.js",
+   "sha256": "eacf0248fbeee9a85f8b46041619dbab424d248554d7ab2b3e9f0fcfb999e058"
+  },
+  {
+   "path": "jsx/host.jsx",
+   "sha256": "6d4c2dfd63aa3c89416289e848f6944277003857c1489bab748142dfe7fb7889"
+  },
+  {
+   "path": "version.json",
+   "sha256": "c3f8711413043d5b0f28847bf85ceb6b75eb5994476d63e6cde92fe0db92c79f"
+  }
+ ]
+}
